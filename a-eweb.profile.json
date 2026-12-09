@@ -1,0 +1,39 @@
+{
+  "site": "kailasakaladhara",
+  "originalUrl": "https://kailasakaladhara.com/",
+  "originalDomain": "kailasakaladhara.com",
+  "siteType": "multi-page",
+  "industry": "classical-dance-music-academy",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Samarkan-style Indic display (shareware, no commercial licence) -> closest open font: Akaya Kanadaka",
+    "allowed": ["Akaya Kanadaka", "Plus Jakarta Sans"],
+    "maxFamilies": 2
+  },
+  "colours": { "brand": ["#FEC61D", "#B3120B"], "maxBrandColours": 2 },
+  "header": { "behaviour": "non-sticky", "navMinPx": 16 },
+  "layout": {
+    "maxSideMarginPx": 56,
+    "maxSectionPaddingPx": 72,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": true,
+    "exemptSelectors": []
+  },
+  "content": { "copy": "short", "allowEyebrows": false, "allowNumberLabels": false },
+  "motion": { "scrollAnimations": "rich", "allowPinnedSections": false, "allowCursorEffects": false, "heroVideoControls": false },
+  "images": { "allowGeneratedImages": false },
+  "design": {
+    "primary": "#11 Dark Luxury",
+    "supporting": [],
+    "layout": ["#62 Asymmetric Grid Design", "#28 Bento Editorial"],
+    "interaction": ["#59 Kinetic Typography", "#72 Scroll-Triggered Animation Design"]
+  },
+  "notes": [
+    "User: grid/tile gaps max 5px; sections edge to edge.",
+    "User: no play/pause buttons, no slide numbers.",
+    "Events page on the original is empty: folded into Gallery.",
+    "Forms have no backend: they compose a WhatsApp message to 9900972078."
+  ]
+}

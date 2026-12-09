@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+_raw
+qa
+*.tsbuildinfo
+next-env.d.ts
+.vercel
+.env*
+audit
+qa-live
+*.log

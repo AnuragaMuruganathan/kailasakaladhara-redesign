@@ -1,0 +1,13 @@
+{
+  "site": "kailasakaladhara",
+  "industry": "classical-dance-music-academy",
+  "style": { "primary": "#11 Dark Luxury", "supporting": [], "layout": ["#62 Asymmetric Grid Design", "#28 Bento Editorial"], "interaction": ["#59 Kinetic Typography", "#72 Scroll-Triggered Animation Design"] },
+  "fonts": ["Akaya Kanadaka", "Plus Jakarta Sans"],
+  "palette": ["#FEC61D", "#B3120B", "#120404"],
+  "hero": "stage-lamp halo from the logo glowing behind transparent cut-out dancers, kinetic letter-by-letter heading on maroon-black",
+  "sections": ["halo hero", "art-form switcher list + stage photo", "guru arch portrait with accolade ribbon", "legacy bento of stage photos with text tiles", "testimonial quote slider", "contact strip + form", "compact footer"],
+  "motifs": ["stage-lamp halo from the logo", "temple-arch image masks", "gold hairline frames"],
+  "components": ["ArtFormSwitcher", "HaloHero", "ArchFrame", "LegacyBento", "QuoteSlider", "AlbumRail", "BranchSwitcher", "AmenityGrid", "StudioVideo"],
+  "header": "non-sticky, logo + wordmark left, menu right, gold Book now",
+  "footer": "compact two-row band on deep maroon"
+}
